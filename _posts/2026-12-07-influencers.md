@@ -23,7 +23,7 @@ In no particular order and without any specific criteria, I wanted to write this
 
 This year's posit conference (posit::conf(2026)) was very heavy on AI, which is not really unexpected and reflects current trends. However, in 2024 posit conf focused more on multilingual work, the novelty of Positron as a Data Science IDE, and some new developments for Quarto. Back then Melissa gave the keynote "Practical Tips for Using Generative AI in Data Science Workflows" that included some of the earliest work I've seen in the topic. Keep in mind that the models back then weren't very good, and the web wasn't flooded with courses and tutorials, yet this keynote already mentioned many pieces of AI-assisted work we now take for granted and also many of the workflows mentioned in the talk are now commonplace. 
  
-Watch on [YouTube](https://www.youtube.com/watch?v=rPeOdc8jTSE){:target="_blank"}
+Watch the Keynote on YouTube: [Practical Tips for Using Generative AI in Data Science Workflows](https://www.youtube.com/watch?v=rPeOdc8jTSE){:target="_blank"}
 
 
 ## [Juan Cruz Rodriguez](https://jcrodriguez.rbind.io/){:target="_blank"}
@@ -64,9 +64,9 @@ Lázaro was very active during 2024-2025 bringing elements from early agentic wo
 Some example packages here: 
 
 [promptmanageR](https://github.com/lazasaurus-ai/promptmanageR){:target="_blank"}  
-[documentoR](https://github.com/MDRCNY/documentoR){:target="_blank"}
-[routerchainR](https://github.com/lazasaurus-ai/routerchainR){:target="_blank"}
-[ralphloop](https://github.com/lazasaurus-ai/ralphloop){:target="_blank"}
+[documentoR](https://github.com/MDRCNY/documentoR){:target="_blank"}  
+[routerchainR](https://github.com/lazasaurus-ai/routerchainR){:target="_blank"}  
+[ralphloop](https://github.com/lazasaurus-ai/ralphloop){:target="_blank"}  
 
 ## [Chris Brown](https://www.seascapemodels.org/){:target="_blank"}
 
@@ -78,7 +78,6 @@ I particularly like the [AI Assistants for Scientific Coding](https://www.seasca
 
 Chris launched and brought me onboard the [Vita ex machina](https://vitaexmachina.substack.com/){:target="_blank"} blog on AI in environmental science and it's been a great experience.
 
-LLMs in research,
 
 ## [Natalie Cooper](https://github.com/nhcooper123){:target="_blank"}
 
